@@ -1,0 +1,13 @@
+{
+  "name": "appstore-ship",
+  "displayName": "App Store Ship",
+  "version": "1.0.0",
+  "description": "End-to-end playbook + commands for releasing native iOS/macOS apps to the App Store from the command line: pre-flight project audit, privacy manifest, simulator screenshots at the right sizes, store metadata, support/privacy web pages, and the archive → export → upload recipe using an App Store Connect API key.",
+  "author": {
+    "name": "Rinat Maltsev"
+  },
+  "homepage": "https://github.com/rmaltsev1/appstore-ship",
+  "repository": "https://github.com/rmaltsev1/appstore-ship",
+  "license": "MIT",
+  "keywords": ["app-store", "ios", "macos", "xcode", "release", "testflight", "fastlane-alternative", "xcodebuild", "app-store-connect"]
+}
