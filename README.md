@@ -31,6 +31,7 @@ the discrete phases:
 | `/metadata [name] [pitch]` | Draft a paste-ready `APP_STORE_METADATA.md` (name, subtitle, description, keywords, review notes…). |
 | `/support-site [name] [email]` | Generate + deploy Support and Privacy pages to GitHub Pages. |
 | `/upload [scheme] [.p8] [keyid] [issuer]` | Archive (unsigned), optionally embed entitlements, then export + upload to App Store Connect. |
+| `/submit-checklist [metadata.md]` | Print the final App Store Connect submission checklist, filled from your `APP_STORE_METADATA.md`. |
 
 Plus reusable `scripts/` (`upload.sh`, `clean-statusbar.sh`, `resize-screenshots.sh`) and
 `templates/` (`PrivacyInfo.xcprivacy`, `exportOptions.plist`).

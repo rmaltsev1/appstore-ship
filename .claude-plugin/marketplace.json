@@ -1,7 +1,7 @@
 {
   "name": "appstore-ship",
   "description": "Tools and a playbook for releasing native iOS/macOS apps to the App Store from the command line with Claude Code.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "owner": {
     "name": "Rinat Maltsev"
   },
